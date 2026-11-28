@@ -1,0 +1,213 @@
+<!DOCTYPE html><html lang="tr"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>WIC Modern Times 2026</title>
+<link href="https://fonts.googleapis.com/css2?family=Big+Shoulders+Display:wght@700;800;900&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#050807;--bone:#e8f0ec;--t2:#a9b7b0;--t3:#7f8c86;--br:#3ee08f;--br2:#9dffcb;--br3:#12834f;--ph:#3ee08f;--err:#ff6b6b;--warn:#e8b54a;--ln:rgba(232,240,236,.1);--ln2:rgba(232,240,236,.22);--gl:rgba(14,18,19,.6);--h:'Big Shoulders Display','Bahnschrift SemiBold Condensed','Bahnschrift','Arial Narrow',sans-serif;--b:'Manrope','Segoe UI',system-ui,sans-serif;--m:var(--b);--ease:cubic-bezier(.2,.8,.2,1)}
+*{box-sizing:border-box;margin:0;padding:0;user-select:none}input,select{user-select:text}
+html,body{width:100%;height:100%;overflow:hidden;background:var(--bg);color:var(--bone);font:400 13px/1.5 var(--b);-webkit-font-smoothing:antialiased;font-variant-numeric:tabular-nums}
+button{font:inherit;color:inherit;background:none;border:0;cursor:pointer}svg{display:block;fill:none;stroke:currentColor;stroke-width:1.5;stroke-linecap:round;stroke-linejoin:round}
+:focus-visible{outline:2px solid var(--br);outline-offset:2px}
+#bg{position:fixed;inset:-2%;transition:transform .7s var(--ease)}
+.sl{position:absolute;inset:0;opacity:0;transition:opacity 1.6s;transform:translateX(var(--sx,0))}
+.sl .im{position:absolute;inset:0;background-size:cover;background-position:center;filter:saturate(.95) contrast(1.06) brightness(var(--br,.85))}
+.sl.on{opacity:1}.sl.on .im{animation:kb 18s ease-out forwards}@keyframes kb{from{transform:scale(1.02)}to{transform:scale(1.09)}}
+.shade{position:fixed;inset:0;pointer-events:none;background:radial-gradient(120% 90% at 70% 40%,transparent 40%,rgba(3,5,5,.75)),linear-gradient(90deg,#050807 0,rgba(5,8,7,.92) 24%,rgba(5,8,7,.45) 52%,rgba(5,8,7,.08) 80%),linear-gradient(0deg,#050807 0,rgba(5,8,7,.7) 16%,transparent 38%),linear-gradient(180deg,rgba(5,8,7,.8),transparent 20%)}
+.grain{position:fixed;inset:0;pointer-events:none;opacity:.1;mix-blend-mode:overlay;background:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='160' height='160'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.9' numOctaves='2'/%3E%3C/filter%3E%3Crect width='160' height='160' filter='url(%23n)'/%3E%3C/svg%3E")}
+.top{position:fixed;inset:0 0 auto;height:60px;z-index:20;display:flex;align-items:center;gap:20px;padding:0 14px 0 26px;background:linear-gradient(180deg,rgba(5,8,7,.92),rgba(5,8,7,0))}
+.top::after{content:"";position:absolute;left:26px;right:26px;bottom:0;height:1px;background:linear-gradient(90deg,var(--br),var(--ln) 18%,var(--ln) 82%,transparent)}
+.brand{display:flex;align-items:center;gap:12px}.brand img{width:38px;height:38px;filter:drop-shadow(0 2px 14px rgba(62,224,143,.4))}
+.brand b{display:block;font:800 22px/1 var(--h);letter-spacing:.14em}.brand small{display:block;margin-top:3px;font:500 11px/1 var(--b);color:var(--br)}
+.nav{position:relative;display:flex;margin-left:18px;padding:4px;border:1px solid var(--ln);border-radius:12px;background:rgba(13,17,18,.55);backdrop-filter:blur(14px)}
+.nb{position:relative;z-index:1;display:flex;align-items:center;gap:8px;height:34px;padding:0 16px;font:600 13px var(--b);color:var(--t3);transition:color .25s}.nb svg{width:16px;height:16px}.nb:hover{color:var(--bone)}.nb.on{color:#04140c}
+.ink{position:absolute;top:4px;bottom:4px;left:4px;width:90px;border-radius:8px;background:linear-gradient(180deg,var(--br2),var(--br) 55%,#1fae6b);box-shadow:0 4px 18px rgba(62,224,143,.28);transition:left .5s var(--ease),width .5s var(--ease)}
+.badge{font-style:normal;min-width:18px;height:18px;padding:0 5px;border-radius:9px;background:var(--br);color:#04140c;font:700 10px/18px var(--b);text-align:center}.nb.on .badge{background:#04140c;color:var(--br2)}
+.tr{margin-left:auto;display:flex;align-items:center;gap:4px}.sync{display:flex;align-items:center;gap:8px;margin-right:10px;font:500 12px var(--b);color:var(--t2);white-space:nowrap}
+.dot{width:6px;height:6px;border-radius:50%;background:var(--ph);box-shadow:0 0 10px var(--ph);animation:bl 2.6s infinite}@keyframes bl{50%{opacity:.35}}
+.usr{display:flex;align-items:center;gap:10px;margin-right:8px;padding:4px 14px 4px 4px;border:1px solid var(--ln);border-radius:30px;background:rgba(13,17,18,.55)}
+.av{width:30px;height:30px;display:grid;place-items:center;border-radius:50%;font:800 14px var(--h);letter-spacing:.04em;background:linear-gradient(160deg,var(--br2),var(--br3));color:#04140c}
+.un{font:700 12px/1.1 var(--b)}.ur{font:500 10px var(--b);color:var(--br)}
+.ib{flex:none;width:34px;height:34px;display:grid;place-items:center;border-radius:8px;color:var(--t3);transition:.2s}.ib svg{width:15px;height:15px}.ib:hover{color:var(--bone);background:rgba(232,240,236,.08)}.ib.x:hover{background:#c42b3c;color:#fff}
+main{position:fixed;left:0;right:0;top:60px;bottom:100px;z-index:10}.pane{position:absolute;inset:0;display:none}.pane.on{display:block;animation:fi .45s var(--ease)}@keyframes fi{from{opacity:0;transform:translateY(10px)}}
+.vr{position:absolute;left:24px;top:50%;transform:translate(-50%,-50%) rotate(-90deg);white-space:nowrap;font:500 10px var(--b);letter-spacing:.3em;color:var(--t3)}
+.hero{position:absolute;left:64px;bottom:30px;width:700px}
+.kick{display:flex;align-items:center;gap:14px;font:600 13px var(--b);color:var(--br)}.kick i{width:40px;height:1px;background:var(--br)}.kick span:first-child{color:var(--bone)}
+h1{width:max-content;white-space:nowrap;margin-top:14px;font:900 172px/.8 var(--h);letter-spacing:-1px;text-transform:uppercase;background:linear-gradient(180deg,#f6fffa 0,#dcefe5 32%,#8ff5bf 55%,#2fc27c 80%,#127a4c);-webkit-background-clip:text;background-clip:text;color:transparent;filter:drop-shadow(0 14px 40px rgba(0,0,0,.75));}
+@keyframes rev{from{clip-path:inset(0 0 100% 0);transform:translateY(24px)}to{clip-path:inset(-10% -60% -10% -5%)}}
+.desc{margin-top:22px;max-width:450px;font-size:13.5px;line-height:1.7;color:var(--t2)}
+.stats{display:flex;margin-top:26px;padding-top:16px;border-top:1px solid var(--ln)}.st{padding-right:30px;margin-right:30px;border-right:1px solid var(--ln)}.st:last-child{border:0}
+.st b{display:block;font:800 40px/1 var(--h);letter-spacing:.02em}.st span{display:block;margin-top:4px;font:500 12px var(--b);color:var(--t3)}
+.side{position:absolute;right:30px;top:20px;bottom:28px;width:340px;display:flex;flex-direction:column;gap:12px}
+.lab{font:600 12px var(--b);color:var(--t3)}.lab b{color:var(--br);font-weight:700}
+.ops{display:flex;flex-direction:column;gap:6px;margin-top:8px}
+.op{position:relative;display:grid;grid-template-columns:30px 1fr auto;align-items:center;gap:10px;height:50px;padding:0 16px;text-align:left;border:1px solid var(--ln);border-radius:12px;background:var(--gl);backdrop-filter:blur(14px);overflow:hidden;transition:height .6s var(--ease),border-color .3s}
+.op img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;opacity:0;transition:opacity .7s;filter:saturate(.8) brightness(.8)}
+.op::before{content:"";position:absolute;inset:0;background:linear-gradient(90deg,rgba(5,8,7,.92),rgba(5,8,7,.35));opacity:0;transition:opacity .6s}
+.op>*{position:relative}.op img{position:absolute}
+.op .n{font:800 18px var(--h);color:var(--t3)}.op .ot b{display:block;font:700 13px/1.2 var(--b)}.op .ot small{display:none;margin-top:3px;font:500 11px var(--b);color:var(--t2)}.op em{font:600 11px var(--b);font-style:normal;color:var(--t3)}
+.op:hover{border-color:var(--ln2)}
+.op.on{height:108px;border-color:rgba(62,224,143,.55)}.op.on img,.op.on::before{opacity:1}.op.on .n,.op.on em{color:var(--br)}.op.on .ot b{font:800 24px/1.05 var(--h);letter-spacing:.03em;text-transform:uppercase}.op.on .ot small{display:block}
+.op i{position:absolute;left:0;bottom:0;height:2px;width:0;background:linear-gradient(90deg,var(--br3),var(--br2))}.op.on i{animation:pf 7.5s linear forwards}.op.past i{width:100%;opacity:.25}@keyframes pf{to{width:100%}}
+.card{position:relative;margin-top:auto;padding:0 0 18px;border:1px solid var(--ln2);border-radius:14px;background:linear-gradient(170deg,rgba(20,25,26,.82),rgba(9,12,13,.9));backdrop-filter:blur(20px);box-shadow:0 30px 70px rgba(0,0,0,.5),inset 0 1px 0 rgba(255,255,255,.06);overflow:hidden}
+.ch{display:flex;justify-content:space-between;align-items:center;padding:12px 18px;border-bottom:1px solid var(--ln)}
+.pill{padding:3px 11px;border-radius:20px;font:700 11px var(--b);color:var(--br2);border:1px solid rgba(62,224,143,.4);background:rgba(62,224,143,.08)}
+.card h3{margin:14px 18px 2px;font:800 26px/1.05 var(--h);letter-spacing:.03em;text-transform:uppercase}.card .dt{margin:0 18px;font:500 12px var(--b);color:var(--t3)}
+.card ul{margin:10px 18px 0;list-style:none;color:var(--t2);font-size:12.5px}.card li{padding-left:16px;position:relative;margin-bottom:2px}.card li::before{content:"";position:absolute;left:0;top:8px;width:6px;height:6px;border-radius:50%;background:var(--br)}
+.lk{margin:14px 18px 0;display:inline-flex;gap:8px;align-items:center;font:700 12px var(--b);color:var(--br)}.lk svg{width:14px;height:14px;transition:transform .3s var(--ease)}.lk:hover svg{transform:translateX(4px)}
+.dock{position:fixed;inset:auto 0 0;height:100px;z-index:20;display:flex;align-items:center;gap:34px;padding:0 30px;background:linear-gradient(0deg,#050707 30%,rgba(5,7,7,.7) 75%,transparent)}
+.dock::before{content:"";position:absolute;left:30px;right:30px;top:0;height:1px;background:linear-gradient(90deg,var(--br),var(--ln) 22%,var(--ln) 78%,transparent)}
+.sys{display:flex;gap:28px}.si{padding-left:14px;border-left:1px solid var(--ln)}.si .lab{display:block;margin-bottom:2px;font-size:11px}.si .v{display:flex;align-items:center;gap:8px;font:600 14px var(--b)}
+.rdy{margin-left:auto;width:170px}.rdy .r{display:flex;justify-content:space-between;font:500 11px var(--b);color:var(--t3)}.rdy .r b{color:var(--br);font-weight:700}.seg{display:flex;gap:3px;margin-top:7px}.seg i{flex:1;height:4px;border-radius:2px;background:linear-gradient(90deg,var(--br3),var(--br2))}.seg i:last-child{opacity:.2}
+.acts{display:flex;align-items:center;gap:16px}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:9px;height:40px;padding:0 18px;border:1px solid var(--ln2);border-radius:8px;background:rgba(232,240,236,.04);font:700 12px var(--b);transition:.2s}
+.btn:hover{border-color:var(--br);color:var(--br2);background:rgba(62,224,143,.08)}.btn.p{border:0;color:#04140c;background:linear-gradient(180deg,var(--br2),var(--br) 55%,#1fae6b);box-shadow:inset 0 1px 0 rgba(255,255,255,.5)}.btn.p:hover{color:#04140c;filter:brightness(1.08)}
+.gh{height:56px;padding:0 24px;font-size:13px}
+.pw{filter:drop-shadow(0 8px 28px rgba(62,224,143,.32))}
+.play{position:relative;overflow:hidden;height:64px;min-width:300px;padding:0 15px 0 30px;display:flex;align-items:center;justify-content:space-between;gap:18px;font:800 23px var(--h);letter-spacing:.14em;text-transform:uppercase;color:#04140c;background:linear-gradient(180deg,#b4ffd6,var(--br) 48%,#148a55);box-shadow:inset 0 1px 0 rgba(255,255,255,.65),inset 0 -3px 0 rgba(0,0,0,.2);clip-path:polygon(14px 0,calc(100% - 14px) 0,100% 14px,100% calc(100% - 14px),calc(100% - 14px) 100%,14px 100%,0 calc(100% - 14px),0 14px);transition:filter .25s}
+.play::after{content:"";position:absolute;top:0;bottom:0;left:-100px;width:70px;background:linear-gradient(90deg,transparent,rgba(255,255,255,.65),transparent);transform:skewX(-20deg)}.play:hover::after{animation:sh .9s}@keyframes sh{to{left:120%}}
+.play:hover{filter:brightness(1.07)}.pi{width:36px;height:36px;display:grid;place-items:center;border-radius:50%;background:#04140c;color:var(--br2);transition:transform .3s var(--ease)}.pi svg{width:18px;height:18px;stroke-width:2}.play:hover .pi{transform:translateX(3px)}
+.pg{position:absolute;inset:0;padding:30px 48px 22px;display:flex;flex-direction:column;background:linear-gradient(90deg,rgba(5,8,7,.9),rgba(5,8,7,.8));backdrop-filter:blur(26px) saturate(.8)}
+.ph{display:flex;justify-content:space-between;align-items:flex-end;margin-bottom:22px;padding-bottom:16px;border-bottom:1px solid var(--ln)}
+.pt{font:900 58px/.9 var(--h);letter-spacing:.02em;text-transform:uppercase}.ps{margin-top:8px;color:var(--t3);font-size:13px}
+.uw{flex:1;min-height:0;display:grid;grid-template-columns:1fr 320px;gap:28px}.feed{overflow:auto;padding-right:10px}
+.entry{position:relative;display:grid;grid-template-columns:110px 1fr;gap:20px;padding:0 0 26px 24px;border-left:1px solid var(--ln)}
+.entry::before{content:"";position:absolute;left:-5px;top:7px;width:9px;height:9px;border-radius:50%;background:var(--bg);border:1px solid var(--t3)}.entry.latest::before{background:var(--br);border-color:var(--br);box-shadow:0 0 0 4px rgba(62,224,143,.15),0 0 14px var(--br)}
+.ver{font:800 26px/1 var(--h);letter-spacing:.03em;color:var(--br2)}.date{margin-top:3px;font:500 12px var(--b);color:var(--t3)}.entry-title{display:flex;align-items:center;gap:10px;font:700 18px var(--b)}
+.tag{display:inline-block;margin:8px 6px 0 0;padding:1px 10px;border-radius:20px;font:600 11px var(--b);color:var(--t2);border:1px solid var(--ln2)}
+.entry ul{margin-top:10px;list-style:none;color:var(--t2);font-size:13px}.entry li{padding-left:16px;position:relative;margin-bottom:4px}.entry li::before{content:"";position:absolute;left:2px;top:9px;width:5px;height:1px;background:var(--br)}
+.panel{position:relative;padding:20px;display:flex;flex-direction:column;gap:12px;align-self:start;border:1px solid var(--ln2);border-radius:14px;background:var(--gl);backdrop-filter:blur(16px);box-shadow:inset 0 1px 0 rgba(255,255,255,.06)}
+.stl{display:flex;gap:9px;font-size:12.5px;color:var(--t2)}.stl .dot{margin-top:6px;flex:none}
+.prog{display:none}.prog.show{display:block}.prog .r{display:flex;justify-content:space-between;font:600 11px var(--b);color:var(--t2)}.tk{height:4px;border-radius:2px;background:rgba(232,240,236,.1);margin-top:6px}.tk i{display:block;height:100%;width:0;border-radius:2px;background:linear-gradient(90deg,var(--br3),var(--br2));box-shadow:0 0 10px var(--br);transition:width .3s}
+.two{display:grid;grid-template-columns:1fr 1fr;gap:8px}.dv{height:1px;background:var(--ln)}.ud{display:none}.ud.open{display:block}
+.in{width:100%;height:44px;padding:0 14px;font:500 13px var(--b);color:var(--bone);background:rgba(0,0,0,.35);border:1px solid var(--ln2);border-radius:8px;outline:0;transition:.2s}.in:focus{border-color:var(--br);box-shadow:0 0 0 3px rgba(62,224,143,.14)}.ud .in{margin-bottom:8px}
+.ig{flex:1;overflow:auto;display:grid;grid-template-columns:1fr 1fr;gap:12px;align-content:start;padding-right:8px}
+.inv-row{position:relative;display:flex;justify-content:space-between;align-items:center;gap:14px;padding:18px 20px;border:1px solid var(--ln);border-radius:12px;background:var(--gl);overflow:hidden}
+.inv-name{font:800 20px var(--h);letter-spacing:.05em;text-transform:uppercase}.inv-det{margin-top:2px;font:500 12px var(--b);color:var(--t3)}
+.state{display:flex;align-items:center;gap:8px;padding:4px 12px;border-radius:20px;font:700 11px var(--b);text-transform:lowercase;color:var(--ph);background:rgba(98,240,172,.08);border:1px solid rgba(98,240,172,.25)}.state::first-letter{text-transform:uppercase}.state.miss{color:var(--err);background:rgba(255,107,107,.08);border-color:rgba(255,107,107,.3)}.state.miss .dot{background:var(--err);box-shadow:0 0 8px var(--err);animation:none}
+.tg{display:grid;grid-template-columns:repeat(3,1fr);gap:14px}
+.tool{position:relative;text-align:left;padding:24px 24px 26px;border:1px solid var(--ln);border-radius:14px;background:var(--gl);backdrop-filter:blur(12px);overflow:hidden;transition:border-color .3s,transform .4s var(--ease)}.tool:hover{border-color:rgba(62,224,143,.55);transform:translateY(-3px)}
+.tool svg{width:42px;height:42px;padding:10px;margin-bottom:28px;border:1px solid rgba(62,224,143,.4);border-radius:50%;color:var(--br)}.tool b{display:block;font:800 22px var(--h);letter-spacing:.04em;text-transform:uppercase}.tool span{display:block;margin-top:6px;font-size:12.5px;color:var(--t3);line-height:1.55}
+.tool::before,.inv-row::before,.card::before,.panel::before{content:"";position:absolute;inset:0;pointer-events:none;opacity:0;transition:opacity .3s;background:radial-gradient(260px circle at var(--mx,50%) var(--my,50%),rgba(62,224,143,.13),transparent 70%)}.tool:hover::before,.inv-row:hover::before,.card:hover::before,.panel:hover::before{opacity:1}
+.ov{position:fixed;inset:0;z-index:100;display:grid;place-items:center;background:radial-gradient(circle at 50% 40%,rgba(14,20,18,.82),rgba(4,6,6,.96));backdrop-filter:blur(20px)}.hidden{display:none}
+.ac{width:410px;padding:34px 36px 32px;background:linear-gradient(170deg,rgba(22,27,28,.92),rgba(9,12,13,.95));border:1px solid var(--ln2);border-radius:18px;box-shadow:0 40px 100px #000,inset 0 1px 0 rgba(255,255,255,.07)}
+.ac img{width:84px;display:block;margin:0 auto 12px;filter:drop-shadow(0 6px 24px rgba(62,224,143,.4))}.ac h2{text-align:center;font:900 36px/1 var(--h);letter-spacing:.08em;text-transform:uppercase}.ac p{text-align:center;font:500 12px var(--b);color:var(--br);margin:6px 0 22px}
+.tabs{display:grid;grid-template-columns:1fr 1fr;margin-bottom:18px;padding:3px;border:1px solid var(--ln);border-radius:10px}.tabs button{height:36px;border-radius:7px;font:700 12px var(--b);color:var(--t3);transition:.25s}.tabs button.active{background:linear-gradient(180deg,var(--br2),var(--br));color:#04140c}
+.fg{margin-bottom:14px}.fg label{display:block;margin-bottom:6px;font:600 12px var(--b);color:var(--t2)}.err{min-height:18px;margin-bottom:8px;color:var(--err);font-size:12px}
+.lc{width:520px}.step{display:flex;justify-content:space-between;align-items:center;gap:12px;padding:13px 0;border-bottom:1px solid var(--ln);font:700 22px var(--h);letter-spacing:.05em;text-transform:uppercase;color:var(--t3);transition:color .3s}.step>span:first-child{flex:1;display:flex;align-items:center;gap:12px}
+.step>span:first-child::before{content:"";width:10px;height:10px;border-radius:50%;border:1px solid var(--t3);transition:.3s}.step .s{font:600 11px var(--b);text-transform:lowercase;letter-spacing:0}.step.running{color:var(--bone)}.step.running>span:first-child::before{border-color:var(--br);box-shadow:0 0 0 4px rgba(62,224,143,.18);animation:bl 1s infinite}.step.running .s{color:var(--warn)}.step.done{color:var(--br2)}.step.done>span:first-child::before{background:var(--br);border-color:var(--br);box-shadow:0 0 12px var(--br)}
+.lb{height:4px;border-radius:2px;background:rgba(232,240,236,.1);margin:22px 0 10px}.lb i{display:block;height:100%;width:0;border-radius:2px;background:linear-gradient(90deg,var(--br3),var(--br2));box-shadow:0 0 14px var(--br);transition:width .4s}#launchOverlay{display:none}#launchOverlay.show{display:grid}
+.toast{position:fixed;left:50%;bottom:122px;transform:translate(-50%,20px);z-index:200;padding:12px 22px;border:1px solid rgba(62,224,143,.5);border-radius:30px;background:rgba(14,18,19,.95);font:600 12.5px var(--b);opacity:0;pointer-events:none;transition:.35s var(--ease)}.toast.show{opacity:1;transform:translate(-50%,0)}
+::-webkit-scrollbar{width:4px}::-webkit-scrollbar-thumb{background:rgba(232,240,236,.2);border-radius:2px}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation-duration:.01s!important;animation-delay:0s!important;transition-duration:.01s!important}}
+.go h1{animation:rev 1.3s .1s var(--ease) both}.go .hero>:not(h1),.go .side>*{animation:fi .8s .3s var(--ease) both}.go .hero>:nth-child(3){animation-delay:.45s}.go .hero>:nth-child(4){animation-delay:.6s}.go .side>:nth-child(2){animation-delay:.5s}
+body:not(.go) .hero,body:not(.go) .side{visibility:hidden}.top,.dock{transition:opacity 1s}body:not(.go) .top,body:not(.go) .dock{opacity:0}
+#intro{position:fixed;inset:0;z-index:400;display:grid;place-items:center;overflow:hidden;cursor:pointer;background:radial-gradient(ellipse at 50% 50%,#08130e 0,#020403 72%);transition:opacity .9s}#intro.out{opacity:0;pointer-events:none}
+#intro .a,#intro .b{position:absolute;text-align:center}@keyframes fo{to{opacity:1}}
+#intro .a{animation:iaO .6s 2.7s forwards}@keyframes iaO{to{opacity:0;filter:blur(8px)}}
+.ia-l{width:0;height:1px;margin:0 auto 24px;background:linear-gradient(90deg,transparent,var(--br),transparent);animation:ln 1.4s .2s var(--ease) forwards}@keyframes ln{to{width:300px}}
+.ia-n{padding-left:.42em;font:800 46px/1 var(--h);text-transform:uppercase;color:var(--bone);opacity:0;animation:nm 1.7s .5s var(--ease) forwards}@keyframes nm{from{opacity:0;letter-spacing:.85em;filter:blur(14px)}to{opacity:1;letter-spacing:.42em;filter:blur(0)}}
+.ia-s{margin-top:16px;font:500 14px var(--b);letter-spacing:.3em;color:var(--br);opacity:0;animation:fo 1s 1.5s forwards}
+#intro::before{content:"";position:absolute;width:70vw;height:34vw;background:radial-gradient(closest-side,rgba(62,224,143,.2),transparent);opacity:0;animation:fo 1.6s 3.2s forwards}
+#intro .b{opacity:0;animation:fo .1s 3.2s forwards}
+.ib-t{font:900 clamp(110px,15.5vw,210px)/.8 var(--h);text-transform:uppercase;color:transparent;-webkit-background-clip:text;background-clip:text;background-image:linear-gradient(110deg,transparent 40%,rgba(255,255,255,.95) 50%,transparent 60%),linear-gradient(180deg,#f6fffa 0,#dcefe5 32%,#8ff5bf 55%,#2fc27c 80%,#127a4c);background-size:60% 100%,100% 100%;background-repeat:no-repeat;background-position:-150% 0,0 0;filter:drop-shadow(0 14px 40px rgba(0,0,0,.7));animation:tt 2.3s 3.2s var(--ease) both,sw 1.4s 4.3s ease-in-out both}
+@keyframes tt{from{transform:scale(1.18);letter-spacing:.12em;opacity:0;filter:blur(16px)}to{transform:scale(1);letter-spacing:-1px;opacity:1;filter:blur(0)}}@keyframes sw{to{background-position:250% 0,0 0}}
+.ib-s{margin-top:26px;font:600 14px var(--b);letter-spacing:.32em;color:var(--t2);opacity:0;animation:fo 1s 4.4s forwards}
+.ia-skip{position:absolute;bottom:28px;left:0;right:0;text-align:center;font:500 11px var(--b);color:var(--t3);opacity:0;animation:fo 1s 1s forwards}
+</style><style>html{zoom:.9!important}</style></head><body>
+<div id="bg"><div class="sl on" style="--sx:26%;--br:.95"><div class="im" style="background-image:url(assets/sf_1_nvg.jpg)"></div></div><div class="sl" style="--sx:16%;--br:.7"><div class="im" style="background-image:url(assets/sf_2_cqb.jpg)"></div></div><div class="sl" style="--sx:0;--br:.95"><div class="im" style="background-image:url(assets/sf_3_heli.jpg)"></div></div><div class="sl" style="--sx:12%;--br:.75"><div class="im" style="background-image:url(assets/sf_4_bordo.jpg)"></div></div></div>
+<div class="shade"></div><div class="grain"></div>
+<header class="top pywebview-drag-region"><div class="brand"><img src="assets/wic_2026_crest.png" alt=""><div><b>WIC</b><small>Özel Kuvvetler</small></div></div>
+<nav class="nav"><span class="ink"></span><button class="nb on" data-tab="home"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="8"/><circle cx="12" cy="12" r="2"/><path d="M12 2v4M12 18v4M2 12h4M18 12h4"/></svg>Komuta</button><button class="nb" data-tab="updates"><svg viewBox="0 0 24 24"><path d="M12 3v12m0 0l-4-4m4 4l4-4M5 20h14"/></svg>Yamalar<em class="badge" id="updCount">0</em></button><button class="nb" data-tab="inventory"><svg viewBox="0 0 24 24"><path d="M12 3l8 4.5v9L12 21l-8-4.5v-9zM4 7.5l8 4.5 8-4.5M12 12v9"/></svg>Envanter</button><button class="nb" data-tab="tools"><svg viewBox="0 0 24 24"><path d="M14.5 6a4 4 0 0 0 4.5 5L10 20l-3-3 9-9z"/></svg>Araçlar</button></nav>
+<div class="tr"><div class="sync"><span class="dot"></span><span id="syncTxt">Senkron · v—</span></div><div class="usr"><div class="av" id="userAvatar">?</div><div><div class="un" id="userName">KOMUTAN</div><div class="ur" id="userRank">Yetkili</div></div></div>
+<button class="ib" id="btnAudio" title="Arayüz sesleri"><svg id="audioIco" viewBox="0 0 24 24"><path d="M4 9v6h4l5 4V5L8 9H4z"/><path d="M16 9a4 4 0 0 1 0 6"/></svg></button><button class="ib" id="btnLogout" title="Çıkış"><svg viewBox="0 0 24 24"><path d="M9 4H5v16h4M16 8l4 4-4 4M20 12H9"/></svg></button>
+<button class="ib" onclick="winMin()" title="Küçült"><svg viewBox="0 0 24 24"><path d="M5 12h14"/></svg></button><button class="ib x" onclick="winClose()" title="Kapat"><svg viewBox="0 0 24 24"><path d="M6 6l12 12M18 6L6 18"/></svg></button></div></header>
+<main>
+<section class="pane on" id="tab-home"><div class="vr">ANKARA · 39.9334° N · 32.8597° E</div>
+<div class="hero"><div class="kick"><span>Rise of Nations</span><i></i><span>Türkiye AAA remaster</span></div><h1 lang="en">Modern<br>Times</h1><p class="desc">Gerçek 3D Türk Silahlı Kuvvetleri birimleri, HD TSK ikonları, saha kayıtlı hava sesleri ve GitHub üzerinden otomatik güncelleme.</p>
+<div class="stats"><div class="st"><b>11</b><span>HD 3D birim</span></div><div class="st"><b>69</b><span>TSK ikonu</span></div><div class="st"><b>24</b><span>Özel bina</span></div><div class="st"><b id="statLaunch">0</b><span>Harekât</span></div></div></div>
+</section>
+<section class="pane" id="tab-updates"><div class="pg"><div class="ph"><div><div class="pt">Yama notları</div><div class="ps">Tüm sürümler ve GitHub otomatik güncelleme</div></div><span class="pill" id="updPanelVer">Mevcut v—</span></div>
+<div class="uw"><div class="feed" id="updatesFeed"></div><div class="panel"><span class="lab">Güncelleme sunucusu</span><div class="stl"><span class="dot"></span><span id="updaterStatusTxt">GitHub sunucusu bağlı. Kontrol etmeye hazır.</span></div>
+<div class="prog" id="updProgWrap"><div class="r"><span id="updProgMsg">Hazırlanıyor…</span><span id="updProgPct">0%</span></div><div class="tk"><i id="updProgFill"></i></div></div>
+<button class="btn p" id="btnCheckUpd">Kontrol et</button><button class="btn p" id="btnInstallRemote" style="display:none">İndir ve kur</button><div class="two"><button class="btn" id="btnLocalZip">.ZIP yükle</button><button class="btn" id="btnMakePatch">Yama üret</button></div><div class="dv"></div><button class="btn" id="btnToggleUrl">Sunucu adresi</button><div class="ud" id="urlDrawer"><input class="in" id="manifestUrlInput" placeholder="https://raw.githubusercontent.com/…/manifest.json"><button class="btn" id="btnSaveUrl" style="width:100%">Kaydet ve test et</button></div></div></div></div></section>
+<section class="pane" id="tab-inventory"><div class="pg"><div class="ph"><div><div class="pt">Envanter</div><div class="ps">Mod bileşenlerinin canlı bütünlük kontrolü</div></div><span class="pill" id="invSummary">—</span></div><div class="ig" id="invGrid"></div></div></section>
+<section class="pane" id="tab-tools"><div class="pg"><div class="ph"><div><div class="pt">Araçlar</div><div class="ps">Klasörlere hızlı erişim ve paylaşım</div></div></div><div class="tg">
+<button class="tool" data-folder="makepatch"><svg viewBox="0 0 24 24"><path d="M12 3v12m0 0l-4-4m4 4l4-4M5 20h14"/></svg><b>Yama paketi üret</b><span>Değişen dosyaları SHA-256 imzalı manifest ile tek .zip paketine çıkarır.</span></button>
+<button class="tool" data-folder="patches"><svg viewBox="0 0 24 24"><path d="M3 7h6l2 2h10v10H3z"/></svg><b>Yama klasörü</b><span>Üretilen .zip ve manifest.json dosyalarını açar.</span></button>
+<button class="tool" data-folder="mod"><svg viewBox="0 0 24 24"><path d="M12 3l8 4.5v9L12 21l-8-4.5v-9zM4 7.5l8 4.5 8-4.5M12 12v9"/></svg><b>Mod klasörü</b><span>WIC Modern Times mod dizinini (art, Data, sounds) açar.</span></button>
+<button class="tool" data-folder="game"><svg viewBox="0 0 24 24"><rect x="3" y="5" width="18" height="14" rx="1"/><path d="M3 9h18"/></svg><b>Oyun klasörü</b><span>rise.exe ve başlatıcının bulunduğu ana dizini açar.</span></button>
+<button class="tool" data-folder="backups"><svg viewBox="0 0 24 24"><path d="M12 3l8 3v6c0 4.5-3.2 7.5-8 9-4.8-1.5-8-4.5-8-9V6z"/></svg><b>Yedekler</b><span>Tüm orijinal dosya yedeklerinin bulunduğu klasörü açar.</span></button>
+<button class="tool" data-folder="friend"><svg viewBox="0 0 24 24"><circle cx="9" cy="8" r="3"/><path d="M3 20c0-4 3-6 6-6s6 2 6 6M16 5a3 3 0 0 1 0 6M18 14c2 .7 3 2.5 3 5"/></svg><b>Arkadaş paketi</b><span>Tam kurulum paketinin bulunduğu klasörü açar.</span></button>
+</div></div></section>
+</main>
+<footer class="dock"><div class="sys"><div class="si"><span class="lab">Motor</span><div class="v" id="dockPath"><span class="dot"></span>rise.exe</div></div><div class="si"><span class="lab">Sürüm</span><div class="v" id="dockVer">v—</div></div><div class="si"><span class="lab">Saat</span><div class="v" id="clockTxt">00:00:00</div></div></div>
+<div class="rdy"><div class="r"><span>Sistem hazırlığı</span><b>98%</b></div><div class="seg"><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i></div></div>
+<div class="acts"><button class="btn gh" onclick="switchTab('updates')">Yama notları</button><div class="pw"><button class="play" id="btnLaunch"><span>Harekâtı başlat</span><span class="pi"><svg viewBox="0 0 24 24"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span></button></div></div></footer>
+<div class="ov hidden" id="authGate"><div class="ac"><img src="assets/wic_2026_crest.png" alt=""><h2>Komuta girişi</h2><p id="authSubtitle">Ankara Komuta Merkezi · Yetkili personel</p><div class="tabs"><button class="active" id="tabLoginBtn" onclick="setAuthMode('login')">Giriş yap</button><button id="tabRegBtn" onclick="setAuthMode('register')">Hesap oluştur</button></div>
+<div class="fg"><label>Kullanıcı adı</label><input class="in" id="authUser" autocomplete="off" placeholder="Komutan adı"></div><div class="fg"><label>Şifre</label><input class="in" id="authPass" type="password" placeholder="••••••••"></div>
+<div id="regExtras" style="display:none"><div class="fg"><label>Şifre tekrar</label><input class="in" id="authPass2" type="password" placeholder="••••••••"></div><div class="fg"><label>Rütbe</label><select class="in" id="authRank"><option value="GENERAL">GENERAL</option><option value="ALBAY">ALBAY</option><option value="BİNBAŞI">BİNBAŞI</option><option value="YÜZBAŞI">YÜZBAŞI</option><option value="KOMUTAN" selected>KOMUTAN</option></select></div></div>
+<div class="err" id="authErr"></div><button class="btn p" id="authSubmitBtn" style="width:100%;height:48px;font-size:13px" onclick="submitAuth()">Giriş yap</button></div></div>
+<div class="ov" id="launchOverlay"><div class="lc"><div class="lab" style="margin-bottom:14px"><b>///</b> Harekât hazırlığı</div><div id="steps"></div><div class="lb"><i id="launchBarFill"></i></div><div class="ps" id="launchSub" style="font-size:12px;color:var(--t3)">Hazırlanıyor…</div></div></div>
+<div class="toast" id="toast"></div><div id="intro"><div class="a"><div class="ia-l"></div><div class="ia-n">Mr Alaattin</div><div class="ia-s">sunar</div></div><div class="b"><div class="ib-t" lang="en">Modern<br>Times</div><div class="ib-s">Türkiye AAA remaster</div></div><div class="ia-skip">Atlamak için tıkla</div></div>
+<script>
+
+const $=id=>document.getElementById(id),esc=s=>String(s??"").replace(/[&<>"]/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c]));
+
+const STEPS=[["Kullanıcı onayı alındı","Komutan kimliği doğrulanıyor…","ONAYLANDI"],["Modlar ve 3D birimler yüklendi","Mod dosyaları ve 3D varlıklar taranıyor…","YÜKLENDİ"],["Güncellemeler kontrol edildi","GitHub sunucusu sorgulanıyor…","GÜNCEL"],["Ses ve grafik motoru hazır","DirectX ve ses paketi hazırlanıyor…","HAZIR"],["Rise of Nations başlatıldı","rise.exe çalıştırılıyor…","BAŞLADI"]];
+const API=()=>window.pywebview&&window.pywebview.api;let audioOn=true,actx=null,authMode="login",launching=false;
+function tone(k){if(!audioOn)return;try{actx=actx||new AudioContext();const o=actx.createOscillator(),g=actx.createGain();o.frequency.value={hover:900,click:520,tick:700,launch:340}[k]||600;o.type="sine";g.gain.value=.025;g.gain.exponentialRampToValueAtTime(.0001,actx.currentTime+.12);o.connect(g);g.connect(actx.destination);o.start();o.stop(actx.currentTime+.13)}catch(e){}}
+function winMin(){tone("click");API()&&API().minimize_window()}function winClose(){tone("click");API()&&API().close_window()}
+$("btnAudio").onclick=()=>{audioOn=!audioOn;$("audioIco").innerHTML=audioOn?'<path d="M4 9v6h4l5 4V5L8 9H4z"/><path d="M16 9a4 4 0 0 1 0 6"/>':'<path d="M4 9v6h4l5 4V5L8 9H4z"/><path d="M17 9l4 6M21 9l-4 6"/>';tone("click")};
+function showToast(m){const t=$("toast");t.textContent=m;t.classList.add("show");clearTimeout(t._h);t._h=setTimeout(()=>t.classList.remove("show"),3000)}
+// Arkaplan fotoğrafları sırayla geçiş yapar (operasyon listesi yok).
+const bgSlides=[...document.querySelectorAll("#bg .sl")];let bgCur=0,bgTimer;
+function setBgSlide(i){if(!bgSlides.length)return;bgSlides[bgCur].classList.remove("on");bgCur=(i+bgSlides.length)%bgSlides.length;void bgSlides[bgCur].offsetWidth;bgSlides[bgCur].classList.add("on")}
+function runBgSlides(){clearInterval(bgTimer);bgTimer=setInterval(()=>setBgSlide(bgCur+1),7500)}
+setBgSlide(0);runBgSlides();
+const nbs=[...document.querySelectorAll(".nb")];
+function switchTab(n){tone("click");nbs.forEach(b=>b.classList.toggle("on",b.dataset.tab===n));document.querySelectorAll(".pane").forEach(p=>p.classList.toggle("on",p.id==="tab-"+n))}
+nbs.forEach(b=>{b.onmouseenter=()=>tone("hover");b.onclick=()=>switchTab(b.dataset.tab)});
+const clk=()=>$("clockTxt").textContent=new Date().toTimeString().slice(0,8);clk();setInterval(clk,1000);
+function renderState(st){if(!st)return;window._lastState=st;const up=st.updates||[],v=st.launcher_version||"";
+$("updCount").textContent=up.length;$("dockVer").textContent="v"+v;$("updPanelVer").textContent="Mevcut v"+v;$("syncTxt").textContent="Senkron · v"+v;if(st.rise_exe_path)$("dockPath").title=st.rise_exe_path;
+const me=st.current_user;if(me){$("userAvatar").textContent=(me.username||"?").slice(0,2).toUpperCase();$("userName").textContent=(me.username||"").toUpperCase();$("userRank").textContent=me.rank||"KOMUTAN";$("statLaunch").textContent=me.launch_count||0}
+if(st.updater_cfg&&st.updater_cfg.manifest_url)$("manifestUrlInput").value=st.updater_cfg.manifest_url;
+
+$("updatesFeed").innerHTML=up.map((u,i)=>`<div class="entry ${i?"":"latest"}"><div><div class="ver">${esc(u.version)}</div><div class="date">${esc(u.date)}</div></div><div><div class="entry-title">${esc(u.title)}${i?"":' <span class="pill">Yeni</span>'}</div><div>${(u.tags||[]).map(t=>`<span class="tag">${esc(t)}</span>`).join("")}</div><ul>${(u.highlights||[]).map(h=>`<li>${esc(h)}</li>`).join("")}</ul></div></div>`).join("");
+const inv=st.inventory||[];$("invSummary").textContent=`${inv.filter(x=>x.ok).length} / ${inv.length} aktif`;
+$("invGrid").innerHTML=inv.map(x=>`<div class="inv-row"><div><div class="inv-name">${esc(x.name)}</div><div class="inv-det">${esc(x.detail)}</div></div><span class="state ${x.ok?"":"miss"}"><span class="dot"></span>${x.ok?"Aktif":"Eksik"}</span></div>`).join("")}
+async function loadState(n){if(!API())return;renderState(await API().get_state());if(n)showToast("Veriler güncellendi.")}
+function setAuthMode(m){authMode=m;$("tabLoginBtn").classList.toggle("active",m==="login");$("tabRegBtn").classList.toggle("active",m==="register");$("regExtras").style.display=m==="register"?"block":"none";$("authSubmitBtn").textContent=m==="register"?"Hesap oluştur":"Giriş yap";$("authErr").textContent=""}
+async function submitAuth(){tone("click");const u=$("authUser").value.trim(),p=$("authPass").value,err=$("authErr");err.textContent="";if(!API())return;let r;
+if(authMode==="register"){if(p!==$("authPass2").value){err.textContent="Şifreler eşleşmiyor.";return}r=await API().register_user(u,p,$("authRank").value)}else r=await API().login_user(u,p);
+if(!r.ok){err.textContent=r.error;return}tone("launch");$("authPass").value="";$("authPass2").value="";$("authGate").classList.add("hidden");await loadState(false);const s=window._lastState;if(s&&s.updater_cfg&&s.updater_cfg.manifest_url&&s.updater_cfg.auto_check_on_start)runCheckUpdates(true)}
+["authUser","authPass","authPass2"].forEach(i=>$(i).addEventListener("keydown",e=>{if(e.key==="Enter")submitAuth()}));
+$("btnLogout").onclick=async()=>{tone("click");if(API())await API().logout_user();setAuthMode("login");$("authGate").classList.remove("hidden")};
+window.onUpdateProgress=(p,m)=>{$("updProgWrap").classList.add("show");$("updProgFill").style.width=p+"%";$("updProgPct").textContent=p+"%";$("updProgMsg").textContent=m};
+async function runCheckUpdates(silent){if(!API())return{ok:true};const t=$("updaterStatusTxt"),inst=$("btnInstallRemote");if(!silent)t.textContent="GitHub sunucusu sorgulanıyor…";const r=await API().check_for_updates();t.textContent=r.message||"";
+if(r.ok&&r.status==="update_available"){inst.style.display="flex";inst.textContent=`v${r.remote.version} İndir ve kur`;$("syncTxt").textContent=`Yeni sürüm · v${r.remote.version}`;showToast(`Yeni güncelleme hazır: v${r.remote.version}`)}else{inst.style.display="none";if(!silent&&r.message)showToast(r.message)}return r}
+$("btnCheckUpd").onclick=()=>{tone("click");runCheckUpdates(false)};$("btnToggleUrl").onclick=()=>{tone("click");$("urlDrawer").classList.toggle("open")};
+$("btnSaveUrl").onclick=async()=>{tone("click");await API().save_updater_settings($("manifestUrlInput").value.trim(),true);showToast("Sunucu adresi kaydedildi.");runCheckUpdates(false)};
+$("btnInstallRemote").onclick=async()=>{tone("launch");const r=await API().download_and_install_update();if(r.ok){showToast(`v${r.version} kuruldu · ${r.applied_files} dosya`);$("btnInstallRemote").style.display="none";await loadState(false)}else showToast(r.error||"Kurulum başarısız.")};
+$("btnLocalZip").onclick=async()=>{tone("click");const r=await API().install_local_patch_zip();if(r.ok){showToast(`${r.file} kuruldu · ${r.applied_files} dosya`);await loadState(false)}else if(!r.cancelled)showToast(r.error||"Yama kurulamadı.")};
+async function makeSharePatch(){tone("click");showToast("Yama paketi hazırlanıyor…");const r=await API().create_shareable_patch();if(r.ok)showToast(`Hazır · ${r.size_mb} MB · ${r.files} dosya`)}
+$("btnMakePatch").onclick=makeSharePatch;
+document.querySelectorAll(".tool").forEach(t=>{t.onmouseenter=()=>tone("hover");t.onclick=()=>{tone("click");if(t.dataset.folder==="makepatch")return makeSharePatch();API()&&API().open_folder(t.dataset.folder)}});
+$("steps").innerHTML=STEPS.map((s,i)=>`<div class="step" id="lStep${i}"><span>${s[0]}</span><span class="s" id="lStat${i}">BEKLİYOR</span></div>`).join("");
+function setStep(i,s,l){const e=$("lStep"+i);e.classList.remove("running","done");if(s)e.classList.add(s);$("lStat"+i).textContent=l}
+const sleep=ms=>new Promise(r=>setTimeout(r,ms));
+$("btnLaunch").onmouseenter=()=>tone("hover");
+$("btnLaunch").onclick=async()=>{if(launching)return;launching=true;tone("click");const ov=$("launchOverlay"),bar=$("launchBarFill"),sub=$("launchSub");STEPS.forEach((_,i)=>setStep(i,"","BEKLİYOR"));bar.style.width="0%";ov.classList.add("show");
+for(let i=0;i<4;i++){sub.textContent=STEPS[i][1];setStep(i,"running","İŞLENİYOR");bar.style.width=(i*20+10)+"%";if(i===2&&API())await Promise.race([runCheckUpdates(true),sleep(1500)]).then(()=>sleep(250));else await sleep(480);setStep(i,"done",STEPS[i][2]);bar.style.width=((i+1)*20)+"%";tone("tick");await sleep(180)}
+sub.textContent=STEPS[4][1];setStep(4,"running","İŞLENİYOR");
+if(API()){const r=await API().launch_game();if(r&&r.ok){setStep(4,"done",STEPS[4][2]);bar.style.width="100%";tone("launch");sub.textContent="Tüm kontroller tamamlandı. İyi harekâtlar komutanım.";await loadState(false);setTimeout(()=>{ov.classList.remove("show");launching=false;API().minimize_window()},1200)}else{ov.classList.remove("show");launching=false;showToast((r&&r.error)||"rise.exe başlatılamadı.")}}else{await sleep(500);setStep(4,"done",STEPS[4][2]);bar.style.width="100%";launching=false}};
+window.addEventListener("pywebviewready",async()=>{const b=await API().get_auth_boot();if(b.last_username)$("authUser").value=b.last_username;
+if(b.auto_logged_in&&b.current_user){await loadState(false);const s=window._lastState;if(s&&s.updater_cfg&&s.updater_cfg.manifest_url&&s.updater_cfg.auto_check_on_start)runCheckUpdates(true);return}
+if(!b.has_users){setAuthMode("register");$("authSubtitle").textContent="İlk giriş · Komutan hesabını oluştur"}else setAuthMode("login");$("authGate").classList.remove("hidden");await loadState(false)});
+
+const ink=document.querySelector(".ink");function moveInk(){const a=document.querySelector(".nb.on");if(a&&ink){ink.style.left=a.offsetLeft+"px";ink.style.width=a.offsetWidth+"px"}}
+const _st=switchTab;switchTab=function(n){_st(n);moveInk()};moveInk();addEventListener("resize",moveInk);document.fonts&&document.fonts.ready.then(moveInk);
+addEventListener("mousemove",e=>{$("bg").style.transform=`translate(${-(e.clientX/innerWidth-.5)*18}px,${-(e.clientY/innerHeight-.5)*10}px)`;const c=e.target.closest&&e.target.closest(".tool,.inv-row,.card,.panel");if(c){const r=c.getBoundingClientRect();c.style.setProperty("--mx",e.clientX-r.left+"px");c.style.setProperty("--my",e.clientY-r.top+"px")}});
+
+(function(){const it=$("intro");let done=false;function fin(){if(done)return;done=true;document.body.classList.add("go");it.classList.add("out");setTimeout(()=>it.remove(),1000)}
+function boom(){if(done||!audioOn)return;try{actx=actx||new AudioContext();const t=actx.currentTime,o=actx.createOscillator(),g=actx.createGain();o.type="sine";o.frequency.setValueAtTime(90,t);o.frequency.exponentialRampToValueAtTime(38,t+1.4);g.gain.setValueAtTime(.18,t);g.gain.exponentialRampToValueAtTime(.0001,t+1.6);o.connect(g);g.connect(actx.destination);o.start();o.stop(t+1.7)}catch(e){}}
+if(matchMedia("(prefers-reduced-motion:reduce)").matches)fin();else{setTimeout(boom,3200);setTimeout(fin,5300);it.addEventListener("click",fin);addEventListener("keydown",fin,{once:true})}})();
+</script></body></html>
