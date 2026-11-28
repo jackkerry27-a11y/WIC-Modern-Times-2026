@@ -50,5 +50,5 @@ if exist "%DSK%" (
 echo.
 echo Tamamlandi. Launcher'i acip kontrol edebilirsiniz.
 echo Surum notlari: kaldirilmis operasyon listesi, 4 fotograflik
-echo siralik gecis, %%%%90 UI olcegi ve sinematik intro.
+echo siralik gecis, %%90 UI olcegi ve sinematik intro.
 pause
