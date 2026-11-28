@@ -1,14 +1,13 @@
 {
-  "version": "2026.21",
+  "version": "2026.22",
   "date": "28 Kasım 2026",
-  "title": "Launcher v2026.21 — PREMIUM arayüz, sıralı arkaplan geçişi ve %90 ölçek",
-  "zip_url": "https://github.com/jackkerry27-a11y/WIC-Modern-Times-2026/releases/download/v2026.21/WIC_Yama_v2026.21.zip",
-  "sha256": "fcfb4b9658d41530736c5e5637fb6a522226d9b03957501f44eb843271eda27f",
+  "title": "Knowledge (k) üretim maliyeti kaldırıldı — tüm kara/hava/deniz birimleri",
+  "zip_url": "https://github.com/jackkerry27-a11y/WIC-Modern-Times-2026/releases/download/v2026.22/WIC_Yama_v2026.22.zip",
+  "sha256": "01f58ab17a775f5ada277f857801d75e493243315ded8be20c08ad5e5b579b03",
   "highlights": [
-    "Launcher arayüzü PREMIUM v2 tasarıma geçti; sinematik 'Mr Alaattin sunar' intro'su korundu.",
-    "Operasyon listesi ve 'Son güncelleme' kartı kaldırıldı; arayüz sadeleştirildi.",
-    "4 arkaplan fotoğrafı 7.5 saniyede bir crossfade + hafif zoom ile sırayla geçiyor.",
-    "Genel UI ölçeği %90'a çekildi; pencere boyutu ve tüm pywebview API'leri aynı kaldı.",
-    "Geri alma scriptleri ve kaynak dosyalar GitHub release sayfasında mevcut."
+    "unitrules.xml içindeki tüm <COST> ve <SUPPORT> alanlarından Knowledge (k) maliyeti silindi.",
+    "Mod dosyasında 175 k masrafı, 142 birim etkilendi; oyun ana dosyasında 9 k masrafı temizlendi.",
+    "Kara, hava ve deniz birimleri artık food/timber/metal/wealth/oil ile üretiliyor; University/Scholar dokunulmadı.",
+    "Yedekler ve tek tık GERI_AL scripti önceki yama paketinde ve yerel backup klasöründe mevcut."
   ]
 }
