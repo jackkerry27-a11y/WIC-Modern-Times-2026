@@ -1,14 +1,14 @@
 {
-  "version": "2026.20",
-  "date": "27 KasÄ±m 2026",
-  "title": "ABD BinalarÄ± USA'ya Ã–zgÃ¼ â€” SÄ±zma, Eski/Yeni KarÄ±ÅŸma ve Library/Hiza DÃ¼zeltmeleri",
-  "zip_url": "https://github.com/jackkerry27-a11y/WIC-Modern-Times-2026/releases/download/v2026.20/WIC_Yama_v2026.20.zip",
-  "sha256": "b166e2e7e599e60b2c606dad38c6a0ff17cc6c0b87ef496339db20d458019f9f",
+  "version": "2026.21",
+  "date": "28 Kasım 2026",
+  "title": "Launcher v2026.21 — PREMIUM arayüz, sıralı arkaplan geçişi ve %90 ölçek",
+  "zip_url": "https://github.com/jackkerry27-a11y/WIC-Modern-Times-2026/releases/download/v2026.21/WIC_Yama_v2026.21.zip",
+  "sha256": "fcfb4b9658d41530736c5e5637fb6a522226d9b03957501f44eb843271eda27f",
   "highlights": [
-    "ABD iÃ§in Ã¼retilen Ã¶zel binalar (abd2026x/abd2026c) sadece USA/COLONIAL kayÄ±tlarÄ±na sabitlendi; diÄŸer Ã¼lkelere (Syria vb.) sÄ±zma engellendi.",
-    "POWERPLANT DEFAULT kaydÄ± vanilla refinery_6.tga'ya dÃ¶ndÃ¼rÃ¼ldÃ¼; refinery_usa.tga sadece POWERPLANT-COLONIAL-AGE0'a verildi. BÃ¶ylece ABD elektrik santrali yalnÄ±z USA'da gÃ¶rÃ¼nÃ¼r.",
-    "COLONIAL age karÄ±ÅŸmalarÄ± (FACTORY/SHIPYARD/STOCKADE/FORTRESS vb.) canonical ref/zbuffer/offset formatÄ±na Ã§ekildi; maÃ§ aÃ§Ä±lÄ±ÅŸÄ±nda eski-yeni bina karÄ±ÅŸmasÄ± azaltÄ±ldÄ±.",
-    "Library ABD binasÄ± sÄ±fÄ±rdan yeniden Ã¼retildi, library_6s ref canvas/bottom-contact hizasÄ±na oturtuldu; siyah ikon/boÅŸ teknoloji gÃ¶rÃ¼nÃ¼mÃ¼ veren uyumsuzluk giderildi.",
-    "Root+mod building_graphics.xml ve ilgili abd2026/refinery TGA'lar senkronlandÄ±; tÃ¼m deÄŸiÅŸiklikler tarihli GERI_AL yedekleriyle alÄ±ndÄ± ve XML parse doÄŸrulandÄ±."
+    "Launcher arayüzü PREMIUM v2 tasarıma geçti; sinematik 'Mr Alaattin sunar' intro'su korundu.",
+    "Operasyon listesi ve 'Son güncelleme' kartı kaldırıldı; arayüz sadeleştirildi.",
+    "4 arkaplan fotoğrafı 7.5 saniyede bir crossfade + hafif zoom ile sırayla geçiyor.",
+    "Genel UI ölçeği %90'a çekildi; pencere boyutu ve tüm pywebview API'leri aynı kaldı.",
+    "Geri alma scriptleri ve kaynak dosyalar GitHub release sayfasında mevcut."
   ]
 }

@@ -2,7 +2,7 @@
 
 Resmi otomatik güncelleme deposu (`WIC_2026_Launcher.exe`).
 
-- **Güncel Sürüm:** `v2026.19`
+- **Güncel Sürüm:** `v2026.21`
 - **Manifest URL:** `https://raw.githubusercontent.com/jackkerry27-a11y/WIC-Modern-Times-2026/main/manifest.json`
 
 
